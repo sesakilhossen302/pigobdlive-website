@@ -35,11 +35,10 @@ export default function AccountDeletePage() {
             <ol className="list-decimal pl-5 space-y-2.5 text-gray-300">
               <li>Open the <strong className="text-white">Pigo Live</strong> app on your mobile device.</li>
               <li>Go to your <strong className="text-white">Profile</strong> tab (bottom right icon).</li>
-              <li>Tap the <strong className="text-white">Settings</strong> gear icon in the top right corner.</li>
-              <li>Select <strong className="text-white">Account &amp; Security</strong>.</li>
-              <li>Tap <strong className="text-pink-400">Delete Account</strong> at the bottom of the screen.</li>
+              <li>Scroll down and tap <strong className="text-pink-400">Delete Account</strong>, just above Logout.</li>
               <li>Read the deletion warning notice carefully.</li>
-              <li>Confirm your password or authentication method and tap <strong className="text-red-400">Permanently Delete Account</strong>.</li>
+              <li>Tap <strong className="text-red-400">Delete my account</strong> to confirm. You will be signed out.</li>
+              <li>Your account and personal data are permanently deleted within <strong className="text-white">7 days</strong>. To cancel before then, email us.</li>
             </ol>
           </section>
 
@@ -70,7 +69,7 @@ export default function AccountDeletePage() {
                 </li>
               </ol>
               <p className="text-xs text-gray-400 italic pt-2">
-                Our support team will verify your identity and process your deletion request within 5 to 7 business days.
+                Our support team will verify your identity and process your deletion request within 7 days.
               </p>
             </div>
           </section>

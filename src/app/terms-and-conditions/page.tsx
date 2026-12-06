@@ -17,7 +17,7 @@ export default function TermsAndConditionsPage() {
           <h1 className="text-3xl sm:text-5xl font-black text-white">Terms of Service &amp; Terms and Conditions</h1>
           <div className="flex flex-wrap gap-4 text-xs text-gray-400">
             <p><span className="font-semibold text-gray-300">Effective Date:</span> July 23, 2026</p>
-            <p><span className="font-semibold text-gray-300">Last Updated:</span> July 23, 2026</p>
+            <p><span className="font-semibold text-gray-300">Last Updated:</span> December 6, 2026</p>
             <p><span className="font-semibold text-gray-300">Package:</span> <code className="bg-white/10 px-1.5 py-0.5 rounded text-pink-400">com.pigobdlive.app</code></p>
           </div>
         </div>
@@ -36,8 +36,8 @@ export default function TermsAndConditionsPage() {
           <section className="space-y-4 border-b border-white/5 pb-6">
             <h2 className="text-xl sm:text-2xl font-bold text-white">1. Eligibility &amp; Age Requirements</h2>
             <ul className="list-disc pl-5 space-y-2 text-gray-300">
-              <li><strong className="text-white">Age Limit:</strong> You must be at least <strong className="text-white">13 years old</strong> (or 18 years old in jurisdictions where 18 is the age of legal majority for live streaming and financial transactions) to create an account and use Pigo Live.</li>
-              <li><strong className="text-white">Minors:</strong> If you are between 13 and 18 years old, you may only use the App under the supervision of a parent or legal guardian who agrees to be bound by these Terms.</li>
+              <li><strong className="text-white">Age Limit:</strong> You must be at least <strong className="text-white">18 years old</strong> to create an account and use Pigo Live.</li>
+              <li><strong className="text-white">Minors:</strong> Pigo Live is not available to anyone under 18. Accounts found to belong to minors are closed.</li>
               <li><strong className="text-white">Account Authority:</strong> By registering, you represent and warrant that you have the legal capacity to enter into a binding agreement.</li>
             </ul>
           </section>

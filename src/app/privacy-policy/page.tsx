@@ -17,7 +17,7 @@ export default function PrivacyPolicyPage() {
           <h1 className="text-3xl sm:text-5xl font-black text-white">Privacy Policy for Pigo Live</h1>
           <div className="flex flex-wrap gap-4 text-xs text-gray-400">
             <p><span className="font-semibold text-gray-300">Effective Date:</span> July 23, 2026</p>
-            <p><span className="font-semibold text-gray-300">Last Updated:</span> July 23, 2026</p>
+            <p><span className="font-semibold text-gray-300">Last Updated:</span> December 6, 2026</p>
             <p><span className="font-semibold text-gray-300">Package:</span> <code className="bg-white/10 px-1.5 py-0.5 rounded text-pink-400">com.pigobdlive.app</code></p>
           </div>
         </div>
@@ -194,7 +194,7 @@ export default function PrivacyPolicyPage() {
               <ol className="list-decimal pl-5 space-y-3 text-sm text-gray-200">
                 <li>
                   <strong className="text-white">In-App Deletion Path:</strong><br />
-                  Go to <span className="bg-white/10 px-2 py-0.5 rounded text-pink-300">Settings &gt; Account &amp; Security &gt; Delete Account</span> inside the App and confirm your password/authentication.
+                  Go to <span className="bg-white/10 px-2 py-0.5 rounded text-pink-300">Profile &gt; Delete Account</span> inside the App and confirm. Your account is deleted within 7 days.
                 </li>
                 <li>
                   <strong className="text-white">Email Request Path:</strong><br />
@@ -220,10 +220,10 @@ export default function PrivacyPolicyPage() {
           <section className="space-y-4 border-b border-white/5 pb-6">
             <h2 className="text-xl sm:text-2xl font-bold text-white">7. Children&apos;s Privacy</h2>
             <p>
-              <strong className="text-white">Pigo Live</strong> is strictly intended for users who are <strong className="text-white">at least 13 years of age</strong> (or 18+ depending on local jurisdiction for live streaming/purchases). We do not knowingly solicit or collect personal information from children under the age of 13.
+              <strong className="text-white">Pigo Live</strong> is strictly intended for users who are <strong className="text-white">at least 18 years of age</strong>. We do not knowingly solicit or collect personal information from anyone under the age of 18.
             </p>
             <p>
-              If we learn that we have collected personal data from a child under 13 without verified parental consent, we will take immediate steps to delete that information and terminate the account. If you believe a child under 13 has provided us with personal data, please contact us at{" "}
+              If we learn that we have collected personal data from anyone under 18, we will take immediate steps to delete that information and terminate the account. If you believe someone under 18 has provided us with personal data, please contact us at{" "}
               <a href="mailto:livepigo7@gmail.com" className="text-pink-400 font-mono underline">
                 livepigo7@gmail.com
               </a>.

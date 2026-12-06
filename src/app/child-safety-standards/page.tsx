@@ -20,7 +20,7 @@ const PACKAGE_NAME = "com.pigobdlive.app";
 // Must be the same email as the Child Safety point of contact in Play Console
 // (the developer account email), or Google rejects the declaration.
 const SAFETY_EMAIL = "maxlivesoft@gmail.com";
-const LAST_UPDATED = "November 24, 2026";
+const LAST_UPDATED = "December 6, 2026";
 
 export const metadata: Metadata = {
   title: `Child Safety Standards (CSAE Policy) - ${APP_NAME} by ${DEVELOPER_NAME}`,
@@ -118,7 +118,7 @@ export default function ChildSafetyStandardsPage() {
           {
             icon: Flag,
             title: "Report in the app",
-            text: "Every profile, live room, and chat has a Report option.",
+            text: "Every user profile in the app has a Report option.",
             color: "text-amber-300",
           },
           {
@@ -185,9 +185,9 @@ export default function ChildSafetyStandardsPage() {
               Age requirements
             </SectionTitle>
             <ul className="list-disc pl-5 space-y-2">
-              <li>Users must be at least <strong className="text-white">13 years old</strong> to create a {APP_NAME} account.</li>
-              <li>Hosting live streams, sending or receiving paid gifts, and withdrawing earnings require users to be <strong className="text-white">18 or older</strong>.</li>
-              <li>Accounts found to belong to a child under 13 are closed, and their personal data is deleted.</li>
+              <li>{APP_NAME} is only for adults. Users must be at least <strong className="text-white">18 years old</strong> to create an account or use the app.</li>
+              <li>On Google Play, {APP_NAME} is restricted to users aged 18 and over, and Google Play blocks users it has determined to be minors.</li>
+              <li>Accounts found to belong to anyone under 18 are closed, and their personal data is deleted.</li>
             </ul>
           </section>
 
@@ -211,8 +211,8 @@ export default function ChildSafetyStandardsPage() {
               <div className="rounded-2xl bg-white/5 border border-white/10 p-5 space-y-2">
                 <p className="text-white font-semibold">In the app</p>
                 <p className="text-sm">
-                  Tap <strong className="text-white">Report</strong> on the user&apos;s profile, the live room, or the chat message, then select{" "}
-                  <strong className="text-[#D4AF37]">Child Safety</strong>.
+                  Tap <strong className="text-white">Report</strong> on the user&apos;s profile, then select{" "}
+                  <strong className="text-[#D4AF37]">Child safety / child abuse</strong>.
                 </p>
               </div>
               <div className="rounded-2xl bg-white/5 border border-white/10 p-5 space-y-2">

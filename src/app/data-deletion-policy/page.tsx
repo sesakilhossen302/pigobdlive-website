@@ -81,7 +81,7 @@ export default function DataDeletionPolicyPage() {
               Users can request data deletion through two methods detailed in our <a href="/account-delete" className="text-pink-400 underline hover:text-pink-300">Account Deletion Guide</a>:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-gray-300">
-              <li><strong className="text-white">In-App:</strong> Profile &gt; Settings &gt; Account &amp; Security &gt; Delete Account.</li>
+              <li><strong className="text-white">In-App:</strong> Profile &gt; Delete Account. Your account is deleted within 7 days.</li>
               <li><strong className="text-white">Email Request:</strong> Send an email to <a href="mailto:livepigo7@gmail.com" className="text-pink-400 font-mono underline">livepigo7@gmail.com</a> with subject <code className="bg-white/10 px-1.5 py-0.5 rounded text-pink-300">&quot;Data Deletion Request&quot;</code>.</li>
             </ul>
           </section>
